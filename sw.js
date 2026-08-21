@@ -1,4 +1,4 @@
-const CACHE = "jueai-workbench-v3";
+const CACHE = "jueai-workbench-v4";
 const APP_SHELL = ["./", "./manifest.webmanifest", "./pwa-192.png", "./pwa-512.png"];
 
 self.addEventListener("install", (event) => {
